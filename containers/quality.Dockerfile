@@ -51,7 +51,7 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get update && \
 		> /etc/apt/sources.list.d/usbradioplus.list && \
 	apt-get update && \
 	DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-		librptadvtone1=0.1.0~alpha1-1 librptadvtone-dev=0.1.0~alpha1-1 && \
+		librptadvtone1=0.1.0~alpha2-1 librptadvtone-dev=0.1.0~alpha2-1 && \
 	rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspace
